@@ -1,0 +1,9 @@
+
+{
+  "name": "TusTrades IA",
+  "description": "Una plataforma avanzada de trading auditada por IA que utiliza diarios de voz y análisis de imágenes para mejorar la disciplina y rentabilidad de los traders.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
